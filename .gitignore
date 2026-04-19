@@ -1,0 +1,10 @@
+# Ignore everything
+*
+
+# Allow these files
+!.gitignore
+!watch-chat.mjs
+!package.json
+!bun.lock
+!LICENSE
+!README.md
